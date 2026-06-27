@@ -90,7 +90,7 @@ Classification Report:
 Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/grandhibhoomika-cloud/Customer_Churn_MLOps>
 ```
 
 Install dependencies
